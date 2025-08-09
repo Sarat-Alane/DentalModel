@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 6
+names: ['Ulcer', 'calculus', 'caries', 'gingivitis', 'hypodontia', 'tooth_discoloration']
+
+roboflow:
+  workspace: rflowworkspace
+  project: ulcer_detection-12cr0-2hoe1
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/rflowworkspace/ulcer_detection-12cr0-2hoe1/dataset/3
